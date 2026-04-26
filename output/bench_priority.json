@@ -1,0 +1,53 @@
+{
+  "scheduler": "priority",
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "analysis": {
+    "scheduler": "priority",
+    "short_jobs": {
+      "count": 6,
+      "latency": {
+        "mean": 0.345,
+        "p50": 0.243,
+        "p99": 0.553,
+        "min": 0.239,
+        "max": 0.553
+      },
+      "ttft": {
+        "mean": 0.247,
+        "p50": 0.239,
+        "p99": 0.264,
+        "min": 0.239,
+        "max": 0.264
+      },
+      "queue_wait": {
+        "mean": 0.097,
+        "p50": 0.004,
+        "p99": 0.29,
+        "min": 0.0,
+        "max": 0.29
+      }
+    },
+    "long_jobs": {
+      "count": 0,
+      "latency": {},
+      "ttft": {},
+      "queue_wait": {}
+    },
+    "overall": {
+      "latency": {
+        "mean": 0.345,
+        "p50": 0.243,
+        "p99": 0.553,
+        "min": 0.239,
+        "max": 0.553
+      },
+      "ttft": {
+        "mean": 0.247,
+        "p50": 0.239,
+        "p99": 0.264,
+        "min": 0.239,
+        "max": 0.264
+      }
+    }
+  }
+}

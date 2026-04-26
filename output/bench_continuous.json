@@ -1,0 +1,43 @@
+{
+  "mode": "continuous",
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "results": [
+    {
+      "batch_size": 1,
+      "n_requests": 1,
+      "n_success": 1,
+      "total_wall_sec": 1.004,
+      "tokens_generated": 80,
+      "tokens_per_sec": 79.7,
+      "requests_per_sec": 0.996,
+      "latency_mean_sec": 0.913,
+      "latency_max_sec": 0.913,
+      "ttft_mean_sec": 0.863
+    },
+    {
+      "batch_size": 2,
+      "n_requests": 2,
+      "n_success": 2,
+      "total_wall_sec": 1.005,
+      "tokens_generated": 160,
+      "tokens_per_sec": 159.3,
+      "requests_per_sec": 1.991,
+      "latency_mean_sec": 0.953,
+      "latency_max_sec": 0.954,
+      "ttft_mean_sec": 0.903
+    },
+    {
+      "batch_size": 4,
+      "n_requests": 4,
+      "n_success": 4,
+      "total_wall_sec": 1.007,
+      "tokens_generated": 320,
+      "tokens_per_sec": 317.7,
+      "requests_per_sec": 3.972,
+      "latency_mean_sec": 0.908,
+      "latency_max_sec": 0.909,
+      "ttft_mean_sec": 0.907
+    }
+  ]
+}

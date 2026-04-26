@@ -1,0 +1,333 @@
+{
+  "config": {
+    "duration_sec": 60,
+    "concurrency": 4,
+    "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_total_gb": 8.19
+  },
+  "results": {
+    "requests_completed": 320,
+    "requests_total": 320,
+    "total_tokens": 17440,
+    "tokens_per_sec": 289.54,
+    "requests_per_sec": 5.313,
+    "latency_mean_sec": 0.694,
+    "latency_p99_sec": 0.792,
+    "ttft_mean_sec": 0.693
+  },
+  "metric_snapshots": [
+    {
+      "uptime_sec": 6.94,
+      "total_requests": 2,
+      "requests_per_sec": 0.288,
+      "latency": {
+        "mean_sec": 0.2885,
+        "p99_sec": 0.1697
+      },
+      "ttft": {
+        "mean_sec": 0.2379,
+        "p99_sec": 0.1194
+      },
+      "queue_wait": {
+        "mean_sec": 0.0505
+      },
+      "throughput": {
+        "total_tokens": 20,
+        "mean_tokens_per_sec": 55.8193,
+        "peak_tokens_per_sec": 83.6
+      },
+      "batching": {
+        "total_batches": 2,
+        "mean_batch_size": 1
+      },
+      "_snapshot_time": 17020.348724165
+    },
+    {
+      "uptime_sec": 11.95,
+      "total_requests": 26,
+      "requests_per_sec": 2.176,
+      "latency": {
+        "mean_sec": 0.6643,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.6596,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0044
+      },
+      "throughput": {
+        "total_tokens": 1328,
+        "mean_tokens_per_sec": 247.803,
+        "peak_tokens_per_sec": 328.33
+      },
+      "batching": {
+        "total_batches": 8,
+        "mean_batch_size": 3.25
+      },
+      "_snapshot_time": 17025.352858197
+    },
+    {
+      "uptime_sec": 16.95,
+      "total_requests": 54,
+      "requests_per_sec": 3.186,
+      "latency": {
+        "mean_sec": 0.6851,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.6824,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0024
+      },
+      "throughput": {
+        "total_tokens": 2892,
+        "mean_tokens_per_sec": 279.3931,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 15,
+        "mean_batch_size": 3.6
+      },
+      "_snapshot_time": 17030.35582629
+    },
+    {
+      "uptime_sec": 21.95,
+      "total_requests": 82,
+      "requests_per_sec": 3.736,
+      "latency": {
+        "mean_sec": 0.6839,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.6814,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0022
+      },
+      "throughput": {
+        "total_tokens": 4380,
+        "mean_tokens_per_sec": 289.3867,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 22,
+        "mean_batch_size": 3.7273
+      },
+      "_snapshot_time": 17035.358541863
+    },
+    {
+      "uptime_sec": 26.95,
+      "total_requests": 106,
+      "requests_per_sec": 3.933,
+      "latency": {
+        "mean_sec": 0.6865,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.6839,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0024
+      },
+      "throughput": {
+        "total_tokens": 5688,
+        "mean_tokens_per_sec": 294.3855,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 28,
+        "mean_batch_size": 3.7857
+      },
+      "_snapshot_time": 17040.361404489
+    },
+    {
+      "uptime_sec": 31.96,
+      "total_requests": 134,
+      "requests_per_sec": 4.193,
+      "latency": {
+        "mean_sec": 0.691,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.6883,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0024
+      },
+      "throughput": {
+        "total_tokens": 7252,
+        "mean_tokens_per_sec": 298.4522,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 35,
+        "mean_batch_size": 3.8286
+      },
+      "_snapshot_time": 17045.3641603
+    },
+    {
+      "uptime_sec": 36.96,
+      "total_requests": 162,
+      "requests_per_sec": 4.383,
+      "latency": {
+        "mean_sec": 0.6896,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.687,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0023
+      },
+      "throughput": {
+        "total_tokens": 8740,
+        "mean_tokens_per_sec": 300.411,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 42,
+        "mean_batch_size": 3.8571
+      },
+      "_snapshot_time": 17050.367449411
+    },
+    {
+      "uptime_sec": 41.96,
+      "total_requests": 186,
+      "requests_per_sec": 4.432,
+      "latency": {
+        "mean_sec": 0.6901,
+        "p99_sec": 0.7966
+      },
+      "ttft": {
+        "mean_sec": 0.6877,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0021
+      },
+      "throughput": {
+        "total_tokens": 10048,
+        "mean_tokens_per_sec": 301.9497,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 48,
+        "mean_batch_size": 3.875
+      },
+      "_snapshot_time": 17055.371164602
+    },
+    {
+      "uptime_sec": 46.97,
+      "total_requests": 214,
+      "requests_per_sec": 4.556,
+      "latency": {
+        "mean_sec": 0.6923,
+        "p99_sec": 0.7965
+      },
+      "ttft": {
+        "mean_sec": 0.6901,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0019
+      },
+      "throughput": {
+        "total_tokens": 11612,
+        "mean_tokens_per_sec": 303.5337,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 55,
+        "mean_batch_size": 3.8909
+      },
+      "_snapshot_time": 17060.375572844
+    },
+    {
+      "uptime_sec": 51.97,
+      "total_requests": 238,
+      "requests_per_sec": 4.579,
+      "latency": {
+        "mean_sec": 0.6924,
+        "p99_sec": 0.7965
+      },
+      "ttft": {
+        "mean_sec": 0.6903,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0018
+      },
+      "throughput": {
+        "total_tokens": 12920,
+        "mean_tokens_per_sec": 304.4335,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 61,
+        "mean_batch_size": 3.9016
+      },
+      "_snapshot_time": 17065.378524382
+    },
+    {
+      "uptime_sec": 56.98,
+      "total_requests": 266,
+      "requests_per_sec": 4.669,
+      "latency": {
+        "mean_sec": 0.6912,
+        "p99_sec": 0.7965
+      },
+      "ttft": {
+        "mean_sec": 0.6893,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0016
+      },
+      "throughput": {
+        "total_tokens": 14408,
+        "mean_tokens_per_sec": 305.0433,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 68,
+        "mean_batch_size": 3.9118
+      },
+      "_snapshot_time": 17070.382743484
+    },
+    {
+      "uptime_sec": 61.98,
+      "total_requests": 294,
+      "requests_per_sec": 4.744,
+      "latency": {
+        "mean_sec": 0.6927,
+        "p99_sec": 0.7965
+      },
+      "ttft": {
+        "mean_sec": 0.6908,
+        "p99_sec": 0.796
+      },
+      "queue_wait": {
+        "mean_sec": 0.0015
+      },
+      "throughput": {
+        "total_tokens": 15972,
+        "mean_tokens_per_sec": 305.9424,
+        "peak_tokens_per_sec": 329.31
+      },
+      "batching": {
+        "total_batches": 75,
+        "mean_batch_size": 3.92
+      },
+      "_snapshot_time": 17075.386605111
+    }
+  ]
+}
